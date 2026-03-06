@@ -1,0 +1,12 @@
+# Ignore all log files
+*.log
+
+# Ignore the dependency folder
+node_modules/
+
+# Ignore environment variables
+.env
+
+# Ignore build directories
+dist/
+build/
